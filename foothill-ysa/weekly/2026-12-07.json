@@ -1,0 +1,15 @@
+{
+  "month": 12,
+  "range": "DECEMBER 7-12",
+  "days": [
+    { "dow": "MON", "num": "7", "text": "Line dancing FHE with Hillside ward! 7 PM at the church (1400 S 1900 E)" },
+    { "dow": "THURS", "num": "10", "text": "RS Christmas service: cocoa & caroling, 7 PM at the church (1400 S 1900 E)" },
+    { "dow": "THURS", "num": "10", "text": "Institute for 26-35 year-olds at 7 PM" },
+    { "dow": "BY DEC", "num": "13", "text": "Give 4 Meadowlark families Christmas! Scan to sign up. Bring gifts to the church, 1400 S 1900 E", "qr": "2026-11-30-giving-qr.png", "qrLabel": "Sign up" }
+  ],
+  "other": [
+    "Dec 13: Giving Machines volunteer training, 3 PM",
+    "Dec 13: Ward Christmas party, 6 PM at 1400 S 1900 E",
+    "Christmas program: want to perform? Talk to Naomi or Ali"
+  ]
+}
