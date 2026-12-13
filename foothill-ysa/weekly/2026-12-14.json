@@ -1,0 +1,14 @@
+{
+  "month": 12,
+  "range": "DECEMBER 14-19",
+  "days": [
+    { "dow": "MON", "num": "14", "text": "FHE: Stake Christmas Devotional! Music & refreshments, 7 PM at the stake center" },
+    { "dow": "THURS", "num": "17", "text": "Institute for 26-35 year-olds at 7 PM" }
+  ],
+  "other": [
+    "Sun Dec 20: 1-hour church, sacrament meeting at noon",
+    "Mon Dec 21: White elephant FHE, 7 PM at 1400 S 1900 E",
+    "Tue Dec 22: Our ward's Giving Machines volunteer shifts",
+    "Ward events now on the Tools app calendar & ward page"
+  ]
+}
