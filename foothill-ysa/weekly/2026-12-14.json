@@ -1,9 +1,29 @@
 {
   "month": 12,
-  "range": "DECEMBER 14-19",
+  "range": "DECEMBER 13-19",
   "days": [
-    { "dow": "MON", "num": "14", "text": "FHE: Stake Christmas Devotional! Music & refreshments, 7 PM at the stake center" },
-    { "dow": "THURS", "num": "17", "text": "Institute for 26-35 year-olds at 7 PM" }
+    {
+      "dow": "TONIGHT",
+      "num": "13",
+      "text": "Ward Christmas party! Trivia, gingerbread, ugly sweaters & dinner, 6 PM at the church (1400 S 1900 E)"
+    },
+    {
+      "dow": "TODAY",
+      "num": "13",
+      "text": "Last day to drop off Meadowlark family gifts at the church (1400 S 1900 E)",
+      "qr": "2026-11-30-giving-qr.png",
+      "qrLabel": "Sign up"
+    },
+    {
+      "dow": "MON",
+      "num": "14",
+      "text": "FHE: Stake Christmas Devotional! Music & refreshments, 7 PM at the stake center"
+    },
+    {
+      "dow": "THURS",
+      "num": "17",
+      "text": "Institute for 26-35 year-olds at 7 PM"
+    }
   ],
   "other": [
     "Sun Dec 20: 1-hour church, sacrament meeting at noon",
