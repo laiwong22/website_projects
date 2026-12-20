@@ -1,0 +1,14 @@
+{
+  "month": 12,
+  "range": "DECEMBER 21-26",
+  "days": [
+    { "dow": "MON", "num": "21", "text": "White elephant FHE! Bring a gift, 7 PM at the church (1400 S 1900 E)" },
+    { "dow": "TUE", "num": "22", "text": "Giving Machines: our ward's volunteer shifts. Sign up via the flyer QR" },
+    { "dow": "SAT", "num": "26", "text": "Serve food at St. Vincent De Paul, 9 AM-12 PM. Close-toed shoes & a hat" }
+  ],
+  "other": [
+    "Mon Dec 28: Game night FHE, 7 PM at 1400 S 1900 E",
+    "Ward events now on the Tools app calendar & ward page",
+    "Merry Christmas from the Foothill YSA Ward!"
+  ]
+}
